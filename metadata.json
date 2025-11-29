@@ -1,0 +1,5 @@
+{
+  "name": "Vooz en off",
+  "description": "Una aplicación de texto a voz especializada en voces narrativas profundas y de ancianos usando Gemini 2.5.",
+  "requestFramePermissions": []
+}
